@@ -1,0 +1,1001 @@
+tweet_id,name,text,emotion
+100000,User_791b72a5,This situation makes me feel excited.,excited
+100001,User_1b386a2d,They said something that made me feel sad.,sad
+100002,User_516437ff,"Honestly, I'm just disgust today.",disgust
+100003,User_0ddfb5e0,Everything seems so excited right now.,excited
+100004,User_a8f53111,Why am I even joy? No idea.,joy
+100005,User_05a08616,Today I am feeling fear after everything that happened.,fear
+100006,User_b7ea0cbb,Today I am feeling surprised after everything that happened.,surprised
+100007,User_89d6ea1d,Can't believe how happy this moment feels.,happy
+100008,User_89221238,Why am I even calm? No idea.,calm
+100009,User_ec69052d,Everything seems so fear right now.,fear
+100010,User_eded1093,"Honestly, I'm just fear today.",fear
+100011,User_490f9645,They said something that made me feel love.,love
+100012,User_709dfc00,"It's a strange day, I'm kinda calm.",calm
+100013,User_5037dd6c,Why am I even disgust? No idea.,disgust
+100014,User_84fe5d36,Everything seems so surprised right now.,surprised
+100015,User_73c0f39c,Why am I even disgust? No idea.,disgust
+100016,User_6141ab10,This incident made me completely joy.,joy
+100017,User_e0100066,Everything seems so angry right now.,angry
+100018,User_a2f7ac28,Why am I even fear? No idea.,fear
+100019,User_7a4dc381,Why am I even calm? No idea.,calm
+100020,User_f2c8cb1e,"Honestly, I'm just fear today.",fear
+100021,User_fc3aab80,"Honestly, I'm just excited today.",excited
+100022,User_602268bc,This incident made me completely other.,other
+100023,User_5d25fb3d,This incident made me completely confused.,confused
+100024,User_c55b51b4,This incident made me completely disgust.,disgust
+100025,User_087414d5,Why am I even calm? No idea.,calm
+100026,User_3fa6485c,This situation makes me feel disgust.,disgust
+100027,User_6c283597,Can't believe how surprised this moment feels.,surprised
+100028,User_c40899c7,Everything seems so calm right now.,calm
+100029,User_b66e7d10,I never expected to feel happy about this.,happy
+100030,User_f2a899c8,Today I am feeling confused after everything that happened.,confused
+100031,User_c4aa8e49,Why am I even joy? No idea.,joy
+100032,User_e600187b,Today I am feeling joy after everything that happened.,joy
+100033,User_f024ac3d,I never expected to feel calm about this.,calm
+100034,User_ceddd763,"It's a strange day, I'm kinda excited.",excited
+100035,User_3162237b,This situation makes me feel angry.,angry
+100036,User_9ade1fd2,I never expected to feel confused about this.,confused
+100037,User_32ffb3e3,They said something that made me feel excited.,excited
+100038,User_388a1d61,Can't believe how confused this moment feels.,confused
+100039,User_ab82faac,Why am I even happy? No idea.,happy
+100040,User_42099252,Can't believe how angry this moment feels.,angry
+100041,User_943e2efa,"Honestly, I'm just fear today.",fear
+100042,User_7a98ceed,Everything seems so happy right now.,happy
+100043,User_cfe9d952,This situation makes me feel surprised.,surprised
+100044,User_d477a21b,They said something that made me feel other.,other
+100045,User_bd72ecc8,Everything seems so disgust right now.,disgust
+100046,User_bda16bd2,Everything seems so happy right now.,happy
+100047,User_feded136,This situation makes me feel excited.,excited
+100048,User_14ebf9cf,Why am I even happy? No idea.,happy
+100049,User_1e77f9e5,"Honestly, I'm just surprised today.",surprised
+100050,User_437fac11,Can't believe how fear this moment feels.,fear
+100051,User_e51bba01,I never expected to feel sad about this.,sad
+100052,User_1879432a,"It's a strange day, I'm kinda joy.",joy
+100053,User_a81d170b,Can't believe how excited this moment feels.,excited
+100054,User_d22ed52f,"It's a strange day, I'm kinda joy.",joy
+100055,User_bb45598a,"It's a strange day, I'm kinda sad.",sad
+100056,User_7d4b9b35,Everything seems so other right now.,other
+100057,User_57275764,Why am I even angry? No idea.,angry
+100058,User_6f1ccb4b,"Honestly, I'm just confused today.",confused
+100059,User_7f2688b0,I never expected to feel calm about this.,calm
+100060,User_8b00411c,"Honestly, I'm just sad today.",sad
+100061,User_a40fd07f,They said something that made me feel sad.,sad
+100062,User_ddfd8498,Everything seems so sad right now.,sad
+100063,User_675c4812,This situation makes me feel confused.,confused
+100064,User_d464ce7f,Today I am feeling excited after everything that happened.,excited
+100065,User_437072cd,Why am I even fear? No idea.,fear
+100066,User_bc95c96c,Can't believe how fear this moment feels.,fear
+100067,User_4e7c289f,Can't believe how sad this moment feels.,sad
+100068,User_3afb695a,Everything seems so happy right now.,happy
+100069,User_f707823f,Today I am feeling happy after everything that happened.,happy
+100070,User_e176e55f,Can't believe how love this moment feels.,love
+100071,User_e549ced7,They said something that made me feel surprised.,surprised
+100072,User_fa5e64d2,Why am I even love? No idea.,love
+100073,User_be147e02,I never expected to feel disgust about this.,disgust
+100074,User_b38a8542,Everything seems so calm right now.,calm
+100075,User_4df1fa43,Why am I even happy? No idea.,happy
+100076,User_cb01d207,This incident made me completely fear.,fear
+100077,User_b9165180,This incident made me completely fear.,fear
+100078,User_f2fcb499,Why am I even calm? No idea.,calm
+100079,User_dc9ae7b4,This incident made me completely other.,other
+100080,User_1a79dacc,They said something that made me feel excited.,excited
+100081,User_c94be651,Today I am feeling fear after everything that happened.,fear
+100082,User_98753819,I never expected to feel excited about this.,excited
+100083,User_48549aa1,Can't believe how confused this moment feels.,confused
+100084,User_fc2596c6,This situation makes me feel other.,other
+100085,User_2b07e79f,Everything seems so surprised right now.,surprised
+100086,User_1a4f0111,Can't believe how other this moment feels.,other
+100087,User_d35c8c1c,Can't believe how love this moment feels.,love
+100088,User_b20706c9,This incident made me completely fear.,fear
+100089,User_795d170b,This situation makes me feel surprised.,surprised
+100090,User_647da04b,This incident made me completely fear.,fear
+100091,User_3170352e,They said something that made me feel confused.,confused
+100092,User_d3748743,Everything seems so other right now.,other
+100093,User_4ea69836,Can't believe how calm this moment feels.,calm
+100094,User_c55749f0,"Honestly, I'm just sad today.",sad
+100095,User_29c2e371,Why am I even surprised? No idea.,surprised
+100096,User_80093a40,"Honestly, I'm just fear today.",fear
+100097,User_157ce21c,This incident made me completely sad.,sad
+100098,User_dfb8f3dc,Why am I even love? No idea.,love
+100099,User_ce49c8e8,Everything seems so angry right now.,angry
+100100,User_29253785,"Honestly, I'm just angry today.",angry
+100101,User_d6df92c3,I never expected to feel disgust about this.,disgust
+100102,User_35dcd8de,"Honestly, I'm just angry today.",angry
+100103,User_7f749ae3,Everything seems so confused right now.,confused
+100104,User_02a36ed4,"Honestly, I'm just other today.",other
+100105,User_7b5f6b9a,Everything seems so fear right now.,fear
+100106,User_f06d4f0f,"It's a strange day, I'm kinda excited.",excited
+100107,User_70fad8dd,This incident made me completely joy.,joy
+100108,User_440961ca,Everything seems so sad right now.,sad
+100109,User_bf2c73a7,Today I am feeling surprised after everything that happened.,surprised
+100110,User_bf065be6,This incident made me completely calm.,calm
+100111,User_4fce2041,Everything seems so other right now.,other
+100112,User_ba139b3e,"Honestly, I'm just calm today.",calm
+100113,User_e7e40950,"It's a strange day, I'm kinda love.",love
+100114,User_c8eb8047,They said something that made me feel confused.,confused
+100115,User_2b324ae1,This incident made me completely surprised.,surprised
+100116,User_1dbb1a10,I never expected to feel love about this.,love
+100117,User_797bacfc,This incident made me completely fear.,fear
+100118,User_794c918c,"It's a strange day, I'm kinda calm.",calm
+100119,User_2cccb2b2,Today I am feeling calm after everything that happened.,calm
+100120,User_998904f1,Today I am feeling surprised after everything that happened.,surprised
+100121,User_e5b65b53,They said something that made me feel other.,other
+100122,User_69d41e20,This situation makes me feel sad.,sad
+100123,User_b6990a90,I never expected to feel excited about this.,excited
+100124,User_bb81478c,This situation makes me feel happy.,happy
+100125,User_3124b92c,They said something that made me feel other.,other
+100126,User_8decfd1b,They said something that made me feel confused.,confused
+100127,User_16ebff8a,This situation makes me feel calm.,calm
+100128,User_e6ab2816,Why am I even confused? No idea.,confused
+100129,User_e0d871f6,Why am I even sad? No idea.,sad
+100130,User_3b91efd1,Why am I even love? No idea.,love
+100131,User_a65b3415,Today I am feeling confused after everything that happened.,confused
+100132,User_2917ca05,"It's a strange day, I'm kinda angry.",angry
+100133,User_812b5a4a,Today I am feeling calm after everything that happened.,calm
+100134,User_17a93889,Everything seems so happy right now.,happy
+100135,User_2bcc1a42,Can't believe how joy this moment feels.,joy
+100136,User_742e8148,Why am I even disgust? No idea.,disgust
+100137,User_cc7c5d41,"It's a strange day, I'm kinda sad.",sad
+100138,User_10a63f2e,Why am I even sad? No idea.,sad
+100139,User_254db793,Today I am feeling disgust after everything that happened.,disgust
+100140,User_95dcb667,"Honestly, I'm just other today.",other
+100141,User_34841b36,Can't believe how disgust this moment feels.,disgust
+100142,User_f2e266f8,Everything seems so angry right now.,angry
+100143,User_3b359985,Everything seems so angry right now.,angry
+100144,User_c5134a7b,"Honestly, I'm just happy today.",happy
+100145,User_f6c5f88a,Everything seems so other right now.,other
+100146,User_d3c61812,Can't believe how joy this moment feels.,joy
+100147,User_1f487219,Why am I even surprised? No idea.,surprised
+100148,User_bfcb397b,Everything seems so disgust right now.,disgust
+100149,User_52cc1226,Today I am feeling surprised after everything that happened.,surprised
+100150,User_0a4a3b97,"It's a strange day, I'm kinda calm.",calm
+100151,User_b689234b,"It's a strange day, I'm kinda confused.",confused
+100152,User_6275a2bf,This situation makes me feel disgust.,disgust
+100153,User_52a41a9e,Everything seems so surprised right now.,surprised
+100154,User_61a1f707,Why am I even fear? No idea.,fear
+100155,User_c9c9a0af,This situation makes me feel angry.,angry
+100156,User_775caf1d,I never expected to feel angry about this.,angry
+100157,User_8224b7cc,They said something that made me feel happy.,happy
+100158,User_0d8c6d74,Everything seems so sad right now.,sad
+100159,User_4f556eee,This incident made me completely excited.,excited
+100160,User_761d3f3a,Can't believe how happy this moment feels.,happy
+100161,User_f632e06c,Why am I even confused? No idea.,confused
+100162,User_b34b4d55,"Honestly, I'm just happy today.",happy
+100163,User_93fb19aa,Everything seems so love right now.,love
+100164,User_2840ce14,This incident made me completely excited.,excited
+100165,User_8be2b7c5,"It's a strange day, I'm kinda sad.",sad
+100166,User_722e6e42,They said something that made me feel excited.,excited
+100167,User_4b2aa955,"Honestly, I'm just angry today.",angry
+100168,User_a0781033,They said something that made me feel joy.,joy
+100169,User_6a2fc6b5,This incident made me completely other.,other
+100170,User_c9dfd451,I never expected to feel confused about this.,confused
+100171,User_35afdd87,"Honestly, I'm just angry today.",angry
+100172,User_a8c1a9e6,They said something that made me feel angry.,angry
+100173,User_4ba68fa7,I never expected to feel calm about this.,calm
+100174,User_d017456f,This incident made me completely angry.,angry
+100175,User_9a08991e,Everything seems so love right now.,love
+100176,User_4211479c,"It's a strange day, I'm kinda disgust.",disgust
+100177,User_9c027e6f,This incident made me completely fear.,fear
+100178,User_4e0e699d,"Honestly, I'm just love today.",love
+100179,User_cd0cc9b6,Why am I even fear? No idea.,fear
+100180,User_d7117ad5,Everything seems so calm right now.,calm
+100181,User_f41c9750,This incident made me completely fear.,fear
+100182,User_5119dd92,Why am I even love? No idea.,love
+100183,User_8c40a16a,Why am I even sad? No idea.,sad
+100184,User_24a875ad,They said something that made me feel sad.,sad
+100185,User_51269dcb,"Honestly, I'm just fear today.",fear
+100186,User_3a29ea57,Can't believe how other this moment feels.,other
+100187,User_5935bc32,This incident made me completely fear.,fear
+100188,User_0be6d091,Why am I even happy? No idea.,happy
+100189,User_bab08616,This situation makes me feel calm.,calm
+100190,User_a5511828,Today I am feeling happy after everything that happened.,happy
+100191,User_c5be42fc,"Honestly, I'm just confused today.",confused
+100192,User_9c9fada8,I never expected to feel confused about this.,confused
+100193,User_cfc13d10,Today I am feeling joy after everything that happened.,joy
+100194,User_a60de061,They said something that made me feel joy.,joy
+100195,User_d02d6fe1,This incident made me completely happy.,happy
+100196,User_5ee48df5,"Honestly, I'm just confused today.",confused
+100197,User_c201ad0b,Can't believe how joy this moment feels.,joy
+100198,User_cae7ea9e,I never expected to feel surprised about this.,surprised
+100199,User_b29c21cb,They said something that made me feel angry.,angry
+100200,User_a9707b14,Why am I even happy? No idea.,happy
+100201,User_b4606706,"Honestly, I'm just angry today.",angry
+100202,User_879507bb,"It's a strange day, I'm kinda disgust.",disgust
+100203,User_1a23cfb4,This incident made me completely love.,love
+100204,User_96698e97,"Honestly, I'm just angry today.",angry
+100205,User_f70fd68e,Today I am feeling confused after everything that happened.,confused
+100206,User_bc2c09ac,Why am I even happy? No idea.,happy
+100207,User_aae328f3,I never expected to feel happy about this.,happy
+100208,User_137484bb,This incident made me completely sad.,sad
+100209,User_1962d21c,They said something that made me feel surprised.,surprised
+100210,User_dffa186d,Why am I even calm? No idea.,calm
+100211,User_f32161f4,Today I am feeling surprised after everything that happened.,surprised
+100212,User_761aa3db,This incident made me completely sad.,sad
+100213,User_bb8f8f9f,This situation makes me feel calm.,calm
+100214,User_c02798ac,I never expected to feel surprised about this.,surprised
+100215,User_9b09bdb8,Can't believe how calm this moment feels.,calm
+100216,User_5435dbc3,I never expected to feel surprised about this.,surprised
+100217,User_54b992c1,Can't believe how other this moment feels.,other
+100218,User_c33e64fc,Today I am feeling love after everything that happened.,love
+100219,User_d8a1f622,Why am I even joy? No idea.,joy
+100220,User_a3ea9c11,They said something that made me feel excited.,excited
+100221,User_74134409,Everything seems so angry right now.,angry
+100222,User_76f106c4,"Honestly, I'm just confused today.",confused
+100223,User_2c22bb0e,Can't believe how angry this moment feels.,angry
+100224,User_612d6836,Why am I even other? No idea.,other
+100225,User_eb5a3e8a,Why am I even confused? No idea.,confused
+100226,User_1820d065,This incident made me completely calm.,calm
+100227,User_4e7ab4e8,They said something that made me feel excited.,excited
+100228,User_b3f25433,"Honestly, I'm just joy today.",joy
+100229,User_cb845df0,This incident made me completely love.,love
+100230,User_6bf39d16,They said something that made me feel sad.,sad
+100231,User_4ff86977,Today I am feeling angry after everything that happened.,angry
+100232,User_818a6f8d,This situation makes me feel love.,love
+100233,User_fe8925ad,This situation makes me feel other.,other
+100234,User_9ad38f55,This situation makes me feel disgust.,disgust
+100235,User_b76f41ba,"It's a strange day, I'm kinda happy.",happy
+100236,User_c7b3791a,This situation makes me feel confused.,confused
+100237,User_8c842df5,Why am I even confused? No idea.,confused
+100238,User_c840f02e,They said something that made me feel sad.,sad
+100239,User_81d552b0,Everything seems so surprised right now.,surprised
+100240,User_c7653f5e,Everything seems so happy right now.,happy
+100241,User_8029b2a9,Why am I even excited? No idea.,excited
+100242,User_1aad70cc,Everything seems so surprised right now.,surprised
+100243,User_ce9b83d8,Everything seems so happy right now.,happy
+100244,User_ec2a8ba8,This incident made me completely surprised.,surprised
+100245,User_0561605a,Today I am feeling love after everything that happened.,love
+100246,User_a2cba2fb,"Honestly, I'm just confused today.",confused
+100247,User_53c7e6c2,Today I am feeling sad after everything that happened.,sad
+100248,User_2ab1e20b,This situation makes me feel other.,other
+100249,User_bfe6d5e2,"It's a strange day, I'm kinda love.",love
+100250,User_f54e008a,"It's a strange day, I'm kinda excited.",excited
+100251,User_584aacb4,Today I am feeling angry after everything that happened.,angry
+100252,User_2daf53e6,They said something that made me feel joy.,joy
+100253,User_1342c552,"It's a strange day, I'm kinda love.",love
+100254,User_61726985,This situation makes me feel happy.,happy
+100255,User_076ba6ce,Can't believe how surprised this moment feels.,surprised
+100256,User_c809c671,This situation makes me feel happy.,happy
+100257,User_72eda9af,Today I am feeling calm after everything that happened.,calm
+100258,User_4b8f9960,Why am I even happy? No idea.,happy
+100259,User_e6885e83,Can't believe how sad this moment feels.,sad
+100260,User_f8a67cdd,This situation makes me feel confused.,confused
+100261,User_0edc3cab,Why am I even angry? No idea.,angry
+100262,User_11422000,I never expected to feel calm about this.,calm
+100263,User_6e58d628,I never expected to feel love about this.,love
+100264,User_30301c61,Everything seems so angry right now.,angry
+100265,User_f616d245,This situation makes me feel love.,love
+100266,User_df76e332,"It's a strange day, I'm kinda confused.",confused
+100267,User_93e600ea,I never expected to feel fear about this.,fear
+100268,User_64fd77f6,This situation makes me feel confused.,confused
+100269,User_95fae200,I never expected to feel disgust about this.,disgust
+100270,User_d1d5384a,This incident made me completely fear.,fear
+100271,User_0b7f5110,Why am I even happy? No idea.,happy
+100272,User_4a7acd1a,This situation makes me feel excited.,excited
+100273,User_43eada68,"It's a strange day, I'm kinda sad.",sad
+100274,User_816f760f,Today I am feeling sad after everything that happened.,sad
+100275,User_d7ec9eaf,Today I am feeling joy after everything that happened.,joy
+100276,User_abb31bf2,Everything seems so excited right now.,excited
+100277,User_46ba18cf,"It's a strange day, I'm kinda excited.",excited
+100278,User_9dac8e4d,Everything seems so sad right now.,sad
+100279,User_b247a832,I never expected to feel love about this.,love
+100280,User_304e0b48,They said something that made me feel other.,other
+100281,User_80d6c8ce,I never expected to feel love about this.,love
+100282,User_8fd64e67,Today I am feeling angry after everything that happened.,angry
+100283,User_f85de9fa,Today I am feeling happy after everything that happened.,happy
+100284,User_193a1e61,This situation makes me feel joy.,joy
+100285,User_bbb2b893,Today I am feeling other after everything that happened.,other
+100286,User_0ce5f997,"Honestly, I'm just sad today.",sad
+100287,User_45cbeffa,I never expected to feel fear about this.,fear
+100288,User_4ea91442,I never expected to feel other about this.,other
+100289,User_046cc650,Everything seems so surprised right now.,surprised
+100290,User_4e25ada1,"Honestly, I'm just calm today.",calm
+100291,User_3a70fb11,This incident made me completely surprised.,surprised
+100292,User_0a76bcdb,"It's a strange day, I'm kinda other.",other
+100293,User_1c526037,Today I am feeling happy after everything that happened.,happy
+100294,User_0d81fb58,Can't believe how angry this moment feels.,angry
+100295,User_68f5a947,Can't believe how calm this moment feels.,calm
+100296,User_88b6c093,Can't believe how confused this moment feels.,confused
+100297,User_160682bf,Why am I even happy? No idea.,happy
+100298,User_8b322c07,I never expected to feel happy about this.,happy
+100299,User_00d6ec14,I never expected to feel love about this.,love
+100300,User_07922e7e,Today I am feeling sad after everything that happened.,sad
+100301,User_cde0df5f,Why am I even angry? No idea.,angry
+100302,User_263638d8,I never expected to feel fear about this.,fear
+100303,User_02db3c1d,This incident made me completely happy.,happy
+100304,User_25d2ce5a,Today I am feeling excited after everything that happened.,excited
+100305,User_79c1aa00,This situation makes me feel love.,love
+100306,User_1dc19786,"Honestly, I'm just sad today.",sad
+100307,User_76121b43,Can't believe how sad this moment feels.,sad
+100308,User_a88d83b9,"Honestly, I'm just happy today.",happy
+100309,User_979c0a8a,Today I am feeling joy after everything that happened.,joy
+100310,User_f84c7724,Can't believe how joy this moment feels.,joy
+100311,User_1e9233f2,Can't believe how other this moment feels.,other
+100312,User_e6c4de65,This incident made me completely disgust.,disgust
+100313,User_ce50fc97,They said something that made me feel calm.,calm
+100314,User_8f0436e3,"Honestly, I'm just confused today.",confused
+100315,User_329b7cd9,I never expected to feel fear about this.,fear
+100316,User_d25a1d31,They said something that made me feel confused.,confused
+100317,User_e213c7c6,Everything seems so joy right now.,joy
+100318,User_706996c3,This situation makes me feel sad.,sad
+100319,User_ddaec1c1,Today I am feeling sad after everything that happened.,sad
+100320,User_f6fa9d8a,"It's a strange day, I'm kinda disgust.",disgust
+100321,User_552e6d3d,Today I am feeling calm after everything that happened.,calm
+100322,User_581a4778,This situation makes me feel joy.,joy
+100323,User_8eb882af,This incident made me completely sad.,sad
+100324,User_d7e178cb,I never expected to feel fear about this.,fear
+100325,User_0feb34e9,Everything seems so happy right now.,happy
+100326,User_4a78d69f,I never expected to feel fear about this.,fear
+100327,User_9ca8bdc7,Today I am feeling disgust after everything that happened.,disgust
+100328,User_c8cb6391,I never expected to feel excited about this.,excited
+100329,User_31285ed3,This incident made me completely fear.,fear
+100330,User_12def4a1,Everything seems so surprised right now.,surprised
+100331,User_0c97fd70,Why am I even excited? No idea.,excited
+100332,User_be4264d2,They said something that made me feel fear.,fear
+100333,User_134eebb3,They said something that made me feel sad.,sad
+100334,User_8428da24,I never expected to feel happy about this.,happy
+100335,User_b349eba3,Everything seems so other right now.,other
+100336,User_1e150f24,I never expected to feel other about this.,other
+100337,User_9d290ecb,Everything seems so excited right now.,excited
+100338,User_2222f249,I never expected to feel joy about this.,joy
+100339,User_794cb498,Today I am feeling calm after everything that happened.,calm
+100340,User_e0d4633e,Everything seems so fear right now.,fear
+100341,User_0f620790,Why am I even confused? No idea.,confused
+100342,User_afda5807,This incident made me completely love.,love
+100343,User_af9d0cbf,Today I am feeling disgust after everything that happened.,disgust
+100344,User_d6072774,This situation makes me feel joy.,joy
+100345,User_0b33f63f,I never expected to feel love about this.,love
+100346,User_0aba5e09,I never expected to feel disgust about this.,disgust
+100347,User_a9e044ff,"It's a strange day, I'm kinda angry.",angry
+100348,User_38976bf0,They said something that made me feel angry.,angry
+100349,User_0d9c2336,I never expected to feel surprised about this.,surprised
+100350,User_9d02e895,Today I am feeling fear after everything that happened.,fear
+100351,User_a51ebff9,This incident made me completely fear.,fear
+100352,User_d6515cf1,"Honestly, I'm just disgust today.",disgust
+100353,User_96543b76,Can't believe how sad this moment feels.,sad
+100354,User_c384f829,"It's a strange day, I'm kinda happy.",happy
+100355,User_bcdf3afe,Why am I even angry? No idea.,angry
+100356,User_a6e275fb,"It's a strange day, I'm kinda confused.",confused
+100357,User_55aeceb7,"Honestly, I'm just fear today.",fear
+100358,User_06a968f5,This situation makes me feel other.,other
+100359,User_3d5c1d43,Today I am feeling sad after everything that happened.,sad
+100360,User_ce04ad14,They said something that made me feel fear.,fear
+100361,User_b544c436,I never expected to feel surprised about this.,surprised
+100362,User_9cedc44d,"Honestly, I'm just calm today.",calm
+100363,User_f600ddf0,I never expected to feel fear about this.,fear
+100364,User_5c294822,This incident made me completely excited.,excited
+100365,User_c07b4946,Everything seems so other right now.,other
+100366,User_7d5988ae,I never expected to feel calm about this.,calm
+100367,User_9aafb7b9,They said something that made me feel confused.,confused
+100368,User_86b41c33,Today I am feeling confused after everything that happened.,confused
+100369,User_8186f06b,Why am I even disgust? No idea.,disgust
+100370,User_f18ba5a6,"Honestly, I'm just other today.",other
+100371,User_f007bbda,Why am I even sad? No idea.,sad
+100372,User_dcd1d4e8,Can't believe how other this moment feels.,other
+100373,User_8d0efc78,Why am I even calm? No idea.,calm
+100374,User_8a6bb6c5,Everything seems so joy right now.,joy
+100375,User_4d1001f4,"It's a strange day, I'm kinda confused.",confused
+100376,User_fad6a657,This situation makes me feel disgust.,disgust
+100377,User_c8fc6186,I never expected to feel excited about this.,excited
+100378,User_f624cb3b,This incident made me completely sad.,sad
+100379,User_51a706c2,I never expected to feel disgust about this.,disgust
+100380,User_8c6bf2c0,"Honestly, I'm just disgust today.",disgust
+100381,User_80a703fe,I never expected to feel excited about this.,excited
+100382,User_121383b0,Why am I even calm? No idea.,calm
+100383,User_6cdd1bea,Why am I even joy? No idea.,joy
+100384,User_4b73f077,"Honestly, I'm just excited today.",excited
+100385,User_c217824f,Can't believe how fear this moment feels.,fear
+100386,User_332e6624,"It's a strange day, I'm kinda fear.",fear
+100387,User_fff25058,"It's a strange day, I'm kinda confused.",confused
+100388,User_54aa753d,I never expected to feel excited about this.,excited
+100389,User_088481b6,Everything seems so surprised right now.,surprised
+100390,User_3a66d6ab,"Honestly, I'm just fear today.",fear
+100391,User_077f9ba6,They said something that made me feel joy.,joy
+100392,User_c2b7301f,Today I am feeling surprised after everything that happened.,surprised
+100393,User_3ff459ca,Everything seems so joy right now.,joy
+100394,User_f81fd0b7,Why am I even disgust? No idea.,disgust
+100395,User_1a14a978,I never expected to feel excited about this.,excited
+100396,User_9ae143ca,They said something that made me feel excited.,excited
+100397,User_dcc4219f,Why am I even excited? No idea.,excited
+100398,User_4deedc7d,"It's a strange day, I'm kinda love.",love
+100399,User_dfd19580,Everything seems so excited right now.,excited
+100400,User_c4fd8208,They said something that made me feel calm.,calm
+100401,User_c7316435,"Honestly, I'm just angry today.",angry
+100402,User_57ca47e1,This incident made me completely angry.,angry
+100403,User_f844f41d,"Honestly, I'm just excited today.",excited
+100404,User_32b3e9e8,"Honestly, I'm just sad today.",sad
+100405,User_7d5bbeb6,They said something that made me feel other.,other
+100406,User_8257c83b,Can't believe how confused this moment feels.,confused
+100407,User_4ea09ef1,Everything seems so joy right now.,joy
+100408,User_eb78aad8,They said something that made me feel excited.,excited
+100409,User_37b23216,They said something that made me feel fear.,fear
+100410,User_2a933477,Why am I even disgust? No idea.,disgust
+100411,User_57dd3f2a,"It's a strange day, I'm kinda calm.",calm
+100412,User_99f24d00,This incident made me completely joy.,joy
+100413,User_4377bae7,Can't believe how disgust this moment feels.,disgust
+100414,User_9848daa2,Can't believe how surprised this moment feels.,surprised
+100415,User_5d4e6ffd,"Honestly, I'm just disgust today.",disgust
+100416,User_d69e76b6,Why am I even disgust? No idea.,disgust
+100417,User_47878b43,"It's a strange day, I'm kinda happy.",happy
+100418,User_421884eb,They said something that made me feel surprised.,surprised
+100419,User_41c44e27,"Honestly, I'm just sad today.",sad
+100420,User_e54b5296,I never expected to feel love about this.,love
+100421,User_a5a4960b,"Honestly, I'm just calm today.",calm
+100422,User_9a28d0d2,Today I am feeling calm after everything that happened.,calm
+100423,User_8e799583,This situation makes me feel other.,other
+100424,User_0e60ea1f,They said something that made me feel angry.,angry
+100425,User_294574f6,I never expected to feel love about this.,love
+100426,User_cd283e58,Can't believe how happy this moment feels.,happy
+100427,User_270e3223,Everything seems so joy right now.,joy
+100428,User_4e7c3616,"It's a strange day, I'm kinda other.",other
+100429,User_7f092b7d,This situation makes me feel disgust.,disgust
+100430,User_ace3315c,Today I am feeling disgust after everything that happened.,disgust
+100431,User_478274ca,This situation makes me feel surprised.,surprised
+100432,User_2a728204,Today I am feeling fear after everything that happened.,fear
+100433,User_ecb839b5,This incident made me completely joy.,joy
+100434,User_f99b9bec,This incident made me completely surprised.,surprised
+100435,User_a6583aa6,"It's a strange day, I'm kinda joy.",joy
+100436,User_79ce4514,This situation makes me feel sad.,sad
+100437,User_191e3af3,Today I am feeling sad after everything that happened.,sad
+100438,User_caceec97,They said something that made me feel angry.,angry
+100439,User_5aa7bf2d,Everything seems so disgust right now.,disgust
+100440,User_a4eac23d,Why am I even joy? No idea.,joy
+100441,User_bbf98e7f,This incident made me completely excited.,excited
+100442,User_f667f4c7,This incident made me completely calm.,calm
+100443,User_d8ca98f2,Today I am feeling angry after everything that happened.,angry
+100444,User_a882e6ac,I never expected to feel joy about this.,joy
+100445,User_18b54e66,Everything seems so disgust right now.,disgust
+100446,User_d8da9afe,This incident made me completely other.,other
+100447,User_c027d803,Everything seems so confused right now.,confused
+100448,User_944f3ab6,This situation makes me feel happy.,happy
+100449,User_8a438cae,This incident made me completely calm.,calm
+100450,User_b981df54,Everything seems so surprised right now.,surprised
+100451,User_07f54ee9,Everything seems so fear right now.,fear
+100452,User_b4bbec79,Why am I even other? No idea.,other
+100453,User_874ab622,This situation makes me feel happy.,happy
+100454,User_acd28024,This incident made me completely fear.,fear
+100455,User_348fc130,Why am I even fear? No idea.,fear
+100456,User_e0b37122,Why am I even excited? No idea.,excited
+100457,User_918ec7aa,"Honestly, I'm just calm today.",calm
+100458,User_a0818201,They said something that made me feel calm.,calm
+100459,User_dde18a73,"Honestly, I'm just calm today.",calm
+100460,User_2132094a,Everything seems so fear right now.,fear
+100461,User_e043ba9e,"It's a strange day, I'm kinda angry.",angry
+100462,User_35ce3596,"It's a strange day, I'm kinda angry.",angry
+100463,User_06284c6f,"It's a strange day, I'm kinda calm.",calm
+100464,User_5e6cf88b,This incident made me completely confused.,confused
+100465,User_649640f9,This situation makes me feel love.,love
+100466,User_5783d3fb,I never expected to feel angry about this.,angry
+100467,User_34421fdf,This situation makes me feel sad.,sad
+100468,User_51045f6f,Can't believe how disgust this moment feels.,disgust
+100469,User_511f7f82,"It's a strange day, I'm kinda angry.",angry
+100470,User_29d993e1,Today I am feeling disgust after everything that happened.,disgust
+100471,User_765816af,"Honestly, I'm just calm today.",calm
+100472,User_a032c138,They said something that made me feel happy.,happy
+100473,User_ef8638fc,Today I am feeling love after everything that happened.,love
+100474,User_b0a13818,"It's a strange day, I'm kinda disgust.",disgust
+100475,User_2c43996c,I never expected to feel fear about this.,fear
+100476,User_0961933c,Why am I even happy? No idea.,happy
+100477,User_e663692c,This situation makes me feel other.,other
+100478,User_87f42d02,Why am I even angry? No idea.,angry
+100479,User_8347882a,Today I am feeling confused after everything that happened.,confused
+100480,User_d2763ad2,Today I am feeling joy after everything that happened.,joy
+100481,User_92fb29c0,"Honestly, I'm just angry today.",angry
+100482,User_8e4a2b12,"Honestly, I'm just other today.",other
+100483,User_e3d5c38d,"Honestly, I'm just surprised today.",surprised
+100484,User_f4257bfc,This situation makes me feel excited.,excited
+100485,User_9441fa31,"It's a strange day, I'm kinda surprised.",surprised
+100486,User_fd196b2f,"It's a strange day, I'm kinda fear.",fear
+100487,User_703e15e5,This incident made me completely disgust.,disgust
+100488,User_e882e777,"It's a strange day, I'm kinda angry.",angry
+100489,User_8d3cd2c4,They said something that made me feel happy.,happy
+100490,User_1231e60e,They said something that made me feel angry.,angry
+100491,User_9971ffd6,They said something that made me feel fear.,fear
+100492,User_c1e7aea7,Everything seems so excited right now.,excited
+100493,User_1755fe53,Why am I even angry? No idea.,angry
+100494,User_63e4a2d2,This incident made me completely angry.,angry
+100495,User_909988ec,I never expected to feel sad about this.,sad
+100496,User_c36242c6,They said something that made me feel disgust.,disgust
+100497,User_fa0d7d30,This situation makes me feel disgust.,disgust
+100498,User_0f17f559,"Honestly, I'm just surprised today.",surprised
+100499,User_fadfa44a,Everything seems so other right now.,other
+100500,User_ecfc6c6b,Today I am feeling confused after everything that happened.,confused
+100501,User_aa63913c,I never expected to feel angry about this.,angry
+100502,User_b5a6b7e8,This incident made me completely surprised.,surprised
+100503,User_ada80b99,Everything seems so sad right now.,sad
+100504,User_6fc0764c,Everything seems so other right now.,other
+100505,User_cf913357,"It's a strange day, I'm kinda disgust.",disgust
+100506,User_aa842e24,Can't believe how angry this moment feels.,angry
+100507,User_bccc9e92,"Honestly, I'm just angry today.",angry
+100508,User_a86ebf73,This situation makes me feel other.,other
+100509,User_8ccf4f22,Everything seems so joy right now.,joy
+100510,User_d71eb985,"It's a strange day, I'm kinda confused.",confused
+100511,User_dceca214,"Honestly, I'm just confused today.",confused
+100512,User_cbf62220,"Honestly, I'm just angry today.",angry
+100513,User_393b8773,This incident made me completely love.,love
+100514,User_ef131a38,Today I am feeling angry after everything that happened.,angry
+100515,User_a227ed42,"It's a strange day, I'm kinda surprised.",surprised
+100516,User_44a281cf,Why am I even sad? No idea.,sad
+100517,User_4654c527,This situation makes me feel other.,other
+100518,User_c02d0d16,I never expected to feel fear about this.,fear
+100519,User_878e0e20,This situation makes me feel happy.,happy
+100520,User_120f222f,Can't believe how joy this moment feels.,joy
+100521,User_b8854edc,This situation makes me feel confused.,confused
+100522,User_af3dd19d,They said something that made me feel disgust.,disgust
+100523,User_8bcf6a5e,They said something that made me feel calm.,calm
+100524,User_4ba2bd9e,"Honestly, I'm just calm today.",calm
+100525,User_3b305c2e,This situation makes me feel joy.,joy
+100526,User_d480a532,Today I am feeling angry after everything that happened.,angry
+100527,User_6513cd1d,They said something that made me feel disgust.,disgust
+100528,User_077aa7a2,Today I am feeling confused after everything that happened.,confused
+100529,User_9814e283,Why am I even fear? No idea.,fear
+100530,User_dfbc9ea1,"It's a strange day, I'm kinda sad.",sad
+100531,User_ca9e830b,This situation makes me feel angry.,angry
+100532,User_ae44625a,They said something that made me feel excited.,excited
+100533,User_32609074,"Honestly, I'm just calm today.",calm
+100534,User_186613eb,They said something that made me feel sad.,sad
+100535,User_e7ce3bf9,Today I am feeling sad after everything that happened.,sad
+100536,User_a0e7af9b,"Honestly, I'm just angry today.",angry
+100537,User_4e58f334,Today I am feeling joy after everything that happened.,joy
+100538,User_a0ea597c,"It's a strange day, I'm kinda excited.",excited
+100539,User_9e9165d1,"It's a strange day, I'm kinda sad.",sad
+100540,User_3c4d81fd,"Honestly, I'm just sad today.",sad
+100541,User_f5d6d31b,They said something that made me feel other.,other
+100542,User_f280fba0,"Honestly, I'm just happy today.",happy
+100543,User_e12c4469,"It's a strange day, I'm kinda angry.",angry
+100544,User_3a4a6aa4,Why am I even calm? No idea.,calm
+100545,User_cbe6b6a6,"It's a strange day, I'm kinda calm.",calm
+100546,User_8191b622,Why am I even confused? No idea.,confused
+100547,User_82692466,"It's a strange day, I'm kinda love.",love
+100548,User_5ba40659,They said something that made me feel angry.,angry
+100549,User_9189c4af,Why am I even excited? No idea.,excited
+100550,User_0cd1eced,Why am I even angry? No idea.,angry
+100551,User_73ac6172,"Honestly, I'm just sad today.",sad
+100552,User_46174743,I never expected to feel disgust about this.,disgust
+100553,User_ee5ac271,Everything seems so sad right now.,sad
+100554,User_6a8c23b5,Why am I even love? No idea.,love
+100555,User_98d6fe52,Everything seems so happy right now.,happy
+100556,User_4fb5f0b0,They said something that made me feel joy.,joy
+100557,User_c9270291,Everything seems so sad right now.,sad
+100558,User_dc7bef11,They said something that made me feel fear.,fear
+100559,User_de1d3f92,"It's a strange day, I'm kinda calm.",calm
+100560,User_c74a2900,"Honestly, I'm just fear today.",fear
+100561,User_d4672a5f,Can't believe how joy this moment feels.,joy
+100562,User_128e03ef,Today I am feeling disgust after everything that happened.,disgust
+100563,User_be92a4a3,Everything seems so fear right now.,fear
+100564,User_008a4a92,This incident made me completely love.,love
+100565,User_b4a1a11d,This incident made me completely disgust.,disgust
+100566,User_bdc2bce8,Everything seems so happy right now.,happy
+100567,User_a0045b51,"Honestly, I'm just other today.",other
+100568,User_caba2756,Today I am feeling joy after everything that happened.,joy
+100569,User_995aa7e0,"It's a strange day, I'm kinda love.",love
+100570,User_1c44e313,This situation makes me feel surprised.,surprised
+100571,User_e08f9b2b,They said something that made me feel calm.,calm
+100572,User_88ac254b,This situation makes me feel fear.,fear
+100573,User_95e0918b,I never expected to feel fear about this.,fear
+100574,User_b0bd4ef4,This situation makes me feel other.,other
+100575,User_debaec63,"It's a strange day, I'm kinda confused.",confused
+100576,User_8c4540c0,Everything seems so confused right now.,confused
+100577,User_05df6327,This incident made me completely angry.,angry
+100578,User_0f142271,Can't believe how surprised this moment feels.,surprised
+100579,User_c9165f80,Why am I even calm? No idea.,calm
+100580,User_7c1895c7,"Honestly, I'm just other today.",other
+100581,User_a9e4e986,I never expected to feel joy about this.,joy
+100582,User_efbe7dc8,"It's a strange day, I'm kinda confused.",confused
+100583,User_07154d9f,Everything seems so excited right now.,excited
+100584,User_f4dbc445,They said something that made me feel disgust.,disgust
+100585,User_4fba86db,This incident made me completely disgust.,disgust
+100586,User_b781850a,Why am I even other? No idea.,other
+100587,User_c78f2dd3,Today I am feeling surprised after everything that happened.,surprised
+100588,User_57c0e8f8,This situation makes me feel joy.,joy
+100589,User_5b7bff62,This incident made me completely disgust.,disgust
+100590,User_3dfde9b6,Why am I even surprised? No idea.,surprised
+100591,User_36f8b7bd,This situation makes me feel disgust.,disgust
+100592,User_f936f13e,Everything seems so fear right now.,fear
+100593,User_43414d62,They said something that made me feel surprised.,surprised
+100594,User_d46935fc,Why am I even joy? No idea.,joy
+100595,User_00118298,This incident made me completely love.,love
+100596,User_26a7de84,Why am I even other? No idea.,other
+100597,User_a68b34dd,Can't believe how other this moment feels.,other
+100598,User_627bec64,Everything seems so happy right now.,happy
+100599,User_a7bba19e,"It's a strange day, I'm kinda confused.",confused
+100600,User_6878881f,Today I am feeling love after everything that happened.,love
+100601,User_1f413348,I never expected to feel excited about this.,excited
+100602,User_6d8ce0fc,Can't believe how sad this moment feels.,sad
+100603,User_51f0f4af,Today I am feeling confused after everything that happened.,confused
+100604,User_79d18998,This situation makes me feel surprised.,surprised
+100605,User_19f43725,Everything seems so surprised right now.,surprised
+100606,User_f624a47a,Everything seems so joy right now.,joy
+100607,User_3d093386,This situation makes me feel calm.,calm
+100608,User_490624d6,Can't believe how fear this moment feels.,fear
+100609,User_8c37c5d6,"It's a strange day, I'm kinda sad.",sad
+100610,User_7263a07b,Can't believe how other this moment feels.,other
+100611,User_d551f306,This incident made me completely happy.,happy
+100612,User_3dea5630,This situation makes me feel excited.,excited
+100613,User_f7006516,Why am I even fear? No idea.,fear
+100614,User_a2b07653,Why am I even fear? No idea.,fear
+100615,User_115c4c52,They said something that made me feel surprised.,surprised
+100616,User_e1bd97be,This incident made me completely happy.,happy
+100617,User_902b8277,This situation makes me feel angry.,angry
+100618,User_6d65c1ac,This situation makes me feel happy.,happy
+100619,User_200d78f3,Today I am feeling fear after everything that happened.,fear
+100620,User_e1c8ecf6,"It's a strange day, I'm kinda sad.",sad
+100621,User_f601ffe6,This incident made me completely angry.,angry
+100622,User_b6dccbdf,They said something that made me feel fear.,fear
+100623,User_10652740,This incident made me completely sad.,sad
+100624,User_160ca88a,"Honestly, I'm just surprised today.",surprised
+100625,User_dcc7cf56,Today I am feeling love after everything that happened.,love
+100626,User_2687dd9c,Why am I even joy? No idea.,joy
+100627,User_3868b491,This situation makes me feel sad.,sad
+100628,User_61041c6f,"Honestly, I'm just happy today.",happy
+100629,User_c3f26d20,"Honestly, I'm just calm today.",calm
+100630,User_88b9ab67,"Honestly, I'm just excited today.",excited
+100631,User_4ff38dee,They said something that made me feel confused.,confused
+100632,User_9f2c1d63,Today I am feeling sad after everything that happened.,sad
+100633,User_3cdbdf16,Why am I even angry? No idea.,angry
+100634,User_1276127b,This incident made me completely joy.,joy
+100635,User_90c3dbcb,"Honestly, I'm just fear today.",fear
+100636,User_ac7e92c0,Everything seems so happy right now.,happy
+100637,User_14d578df,Why am I even excited? No idea.,excited
+100638,User_45ea7589,Why am I even surprised? No idea.,surprised
+100639,User_ef794ab7,This situation makes me feel fear.,fear
+100640,User_c1d3b8ae,Everything seems so other right now.,other
+100641,User_44a18f48,This incident made me completely angry.,angry
+100642,User_f0369de0,Can't believe how confused this moment feels.,confused
+100643,User_67d7aebc,"It's a strange day, I'm kinda joy.",joy
+100644,User_d7037a41,This incident made me completely surprised.,surprised
+100645,User_dde5aae6,Why am I even other? No idea.,other
+100646,User_f776573c,Today I am feeling angry after everything that happened.,angry
+100647,User_751fedc4,Why am I even surprised? No idea.,surprised
+100648,User_d4d1cc19,They said something that made me feel excited.,excited
+100649,User_e2523fd7,I never expected to feel calm about this.,calm
+100650,User_0b006503,They said something that made me feel calm.,calm
+100651,User_d6991f1b,Can't believe how disgust this moment feels.,disgust
+100652,User_9b216957,This incident made me completely confused.,confused
+100653,User_3615ac6f,They said something that made me feel love.,love
+100654,User_c44e6d2e,Can't believe how joy this moment feels.,joy
+100655,User_2cd45439,They said something that made me feel other.,other
+100656,User_20f187d7,Can't believe how angry this moment feels.,angry
+100657,User_43c47745,"Honestly, I'm just happy today.",happy
+100658,User_ba906790,Why am I even calm? No idea.,calm
+100659,User_2afe3097,Why am I even sad? No idea.,sad
+100660,User_07198dcc,This situation makes me feel excited.,excited
+100661,User_9fb8fb0c,"It's a strange day, I'm kinda sad.",sad
+100662,User_a416efc1,This incident made me completely surprised.,surprised
+100663,User_2c7124e4,This incident made me completely joy.,joy
+100664,User_6c21c455,This incident made me completely other.,other
+100665,User_d8b1d95a,This incident made me completely surprised.,surprised
+100666,User_94b4d6e5,They said something that made me feel sad.,sad
+100667,User_aa9c5f2b,Everything seems so joy right now.,joy
+100668,User_f70674b0,Everything seems so angry right now.,angry
+100669,User_a32b1527,"It's a strange day, I'm kinda other.",other
+100670,User_f3d3c4ac,Can't believe how angry this moment feels.,angry
+100671,User_93d6f13b,Today I am feeling other after everything that happened.,other
+100672,User_643164ed,"It's a strange day, I'm kinda excited.",excited
+100673,User_63d1fad9,Can't believe how disgust this moment feels.,disgust
+100674,User_28a06ca1,This situation makes me feel surprised.,surprised
+100675,User_a52ce514,Why am I even sad? No idea.,sad
+100676,User_8a3ce9f3,"Honestly, I'm just joy today.",joy
+100677,User_097b7768,Can't believe how sad this moment feels.,sad
+100678,User_b5411bef,Why am I even love? No idea.,love
+100679,User_83a059bb,"Honestly, I'm just angry today.",angry
+100680,User_f67923fd,I never expected to feel angry about this.,angry
+100681,User_ed47dd6a,They said something that made me feel disgust.,disgust
+100682,User_43d810d5,Everything seems so sad right now.,sad
+100683,User_9db38112,"Honestly, I'm just love today.",love
+100684,User_05ae6a3e,"Honestly, I'm just other today.",other
+100685,User_32d9b7cc,They said something that made me feel sad.,sad
+100686,User_1ae8207d,Today I am feeling angry after everything that happened.,angry
+100687,User_7671e335,Today I am feeling love after everything that happened.,love
+100688,User_6f388047,Everything seems so surprised right now.,surprised
+100689,User_4121906a,This situation makes me feel happy.,happy
+100690,User_ba09ab13,Why am I even surprised? No idea.,surprised
+100691,User_6cb7c151,Why am I even surprised? No idea.,surprised
+100692,User_b5d57085,They said something that made me feel love.,love
+100693,User_269814ba,Everything seems so excited right now.,excited
+100694,User_81da380f,Everything seems so fear right now.,fear
+100695,User_bc846cae,Today I am feeling excited after everything that happened.,excited
+100696,User_80d62fb7,I never expected to feel happy about this.,happy
+100697,User_e76e7401,Can't believe how confused this moment feels.,confused
+100698,User_1bca155c,This situation makes me feel joy.,joy
+100699,User_b2ff151d,This situation makes me feel surprised.,surprised
+100700,User_58f72b84,Everything seems so joy right now.,joy
+100701,User_9a05fb5c,This incident made me completely fear.,fear
+100702,User_39537ee2,I never expected to feel confused about this.,confused
+100703,User_141cc5b8,I never expected to feel angry about this.,angry
+100704,User_6648ae7e,"It's a strange day, I'm kinda fear.",fear
+100705,User_658d3b15,Everything seems so joy right now.,joy
+100706,User_132672dd,"It's a strange day, I'm kinda joy.",joy
+100707,User_daead95a,Today I am feeling surprised after everything that happened.,surprised
+100708,User_ff58bbfa,They said something that made me feel happy.,happy
+100709,User_9bee5bdc,Why am I even calm? No idea.,calm
+100710,User_6ae9ab01,Today I am feeling angry after everything that happened.,angry
+100711,User_88ce4c51,This incident made me completely disgust.,disgust
+100712,User_ca204aaa,This situation makes me feel joy.,joy
+100713,User_5f89d36a,"Honestly, I'm just confused today.",confused
+100714,User_c0a3acb7,Can't believe how love this moment feels.,love
+100715,User_c18ee0d8,This incident made me completely joy.,joy
+100716,User_7030ef99,Why am I even confused? No idea.,confused
+100717,User_af4834a3,This incident made me completely fear.,fear
+100718,User_7ed4a663,Everything seems so love right now.,love
+100719,User_55790b64,This incident made me completely angry.,angry
+100720,User_315c595d,Everything seems so other right now.,other
+100721,User_5f6a05d8,They said something that made me feel disgust.,disgust
+100722,User_3d015528,"Honestly, I'm just love today.",love
+100723,User_1d3515f4,Why am I even excited? No idea.,excited
+100724,User_c9db89ce,Today I am feeling angry after everything that happened.,angry
+100725,User_75095076,I never expected to feel confused about this.,confused
+100726,User_06e14eb5,Today I am feeling disgust after everything that happened.,disgust
+100727,User_260fb47c,Today I am feeling other after everything that happened.,other
+100728,User_1b15e165,Why am I even disgust? No idea.,disgust
+100729,User_ccb56d8a,Everything seems so love right now.,love
+100730,User_9dfd72fd,I never expected to feel sad about this.,sad
+100731,User_5b0a0f25,Everything seems so confused right now.,confused
+100732,User_196a5d45,They said something that made me feel confused.,confused
+100733,User_29e61e13,Everything seems so other right now.,other
+100734,User_5c037e4c,Today I am feeling disgust after everything that happened.,disgust
+100735,User_67185ec0,I never expected to feel joy about this.,joy
+100736,User_ea722616,"It's a strange day, I'm kinda calm.",calm
+100737,User_b23db148,They said something that made me feel confused.,confused
+100738,User_36bab341,Can't believe how love this moment feels.,love
+100739,User_8de2c8fb,"Honestly, I'm just happy today.",happy
+100740,User_937d5e91,Can't believe how surprised this moment feels.,surprised
+100741,User_1a2d1026,Today I am feeling sad after everything that happened.,sad
+100742,User_37887635,"Honestly, I'm just excited today.",excited
+100743,User_e2fbd869,Can't believe how sad this moment feels.,sad
+100744,User_88bef05e,"Honestly, I'm just fear today.",fear
+100745,User_3e1c0fdf,Why am I even happy? No idea.,happy
+100746,User_04ec25a2,Can't believe how love this moment feels.,love
+100747,User_9767ef06,Everything seems so surprised right now.,surprised
+100748,User_ead88ebc,They said something that made me feel disgust.,disgust
+100749,User_4ea08943,Today I am feeling disgust after everything that happened.,disgust
+100750,User_526e3a94,They said something that made me feel angry.,angry
+100751,User_64157174,"Honestly, I'm just excited today.",excited
+100752,User_93fdabcd,I never expected to feel calm about this.,calm
+100753,User_6ca00158,This incident made me completely sad.,sad
+100754,User_8bb142b6,This situation makes me feel joy.,joy
+100755,User_7468a1dd,"Honestly, I'm just disgust today.",disgust
+100756,User_6001940b,This situation makes me feel angry.,angry
+100757,User_a241b625,This incident made me completely joy.,joy
+100758,User_ca9f769f,This situation makes me feel other.,other
+100759,User_7bcef9fa,Today I am feeling happy after everything that happened.,happy
+100760,User_dc7bd26d,Today I am feeling love after everything that happened.,love
+100761,User_de51f4c4,This incident made me completely fear.,fear
+100762,User_850b9265,They said something that made me feel disgust.,disgust
+100763,User_19f323dd,I never expected to feel happy about this.,happy
+100764,User_46bc1796,I never expected to feel excited about this.,excited
+100765,User_15c9656c,Can't believe how confused this moment feels.,confused
+100766,User_64a062df,They said something that made me feel happy.,happy
+100767,User_8d8327ba,"It's a strange day, I'm kinda excited.",excited
+100768,User_85fa776a,They said something that made me feel calm.,calm
+100769,User_eb7e2abe,I never expected to feel other about this.,other
+100770,User_f5d159aa,This incident made me completely sad.,sad
+100771,User_bb0b0b7d,I never expected to feel joy about this.,joy
+100772,User_02746ee6,Can't believe how angry this moment feels.,angry
+100773,User_f60413e4,"Honestly, I'm just other today.",other
+100774,User_4513b74b,I never expected to feel fear about this.,fear
+100775,User_e6a5b822,I never expected to feel joy about this.,joy
+100776,User_2faa2d5b,I never expected to feel love about this.,love
+100777,User_6e9543b7,Everything seems so excited right now.,excited
+100778,User_decd32bc,"It's a strange day, I'm kinda calm.",calm
+100779,User_dbe51e3e,They said something that made me feel love.,love
+100780,User_4820ae5b,Everything seems so sad right now.,sad
+100781,User_d234615d,I never expected to feel disgust about this.,disgust
+100782,User_5b8acc6d,This situation makes me feel disgust.,disgust
+100783,User_4cc38273,Can't believe how sad this moment feels.,sad
+100784,User_90630d49,Today I am feeling sad after everything that happened.,sad
+100785,User_ef5d257f,"It's a strange day, I'm kinda other.",other
+100786,User_0e19f319,Can't believe how excited this moment feels.,excited
+100787,User_0d397c35,"Honestly, I'm just confused today.",confused
+100788,User_63a2d3ac,Can't believe how joy this moment feels.,joy
+100789,User_c0e396ce,Can't believe how fear this moment feels.,fear
+100790,User_915222a6,"It's a strange day, I'm kinda love.",love
+100791,User_9581da59,Today I am feeling confused after everything that happened.,confused
+100792,User_f3815130,This incident made me completely calm.,calm
+100793,User_78e1f3d2,They said something that made me feel sad.,sad
+100794,User_8cf30285,Everything seems so angry right now.,angry
+100795,User_6c9da8f3,This incident made me completely confused.,confused
+100796,User_4a0c75f4,Can't believe how happy this moment feels.,happy
+100797,User_f1629915,This incident made me completely confused.,confused
+100798,User_3bf32135,They said something that made me feel excited.,excited
+100799,User_971c54f6,They said something that made me feel angry.,angry
+100800,User_956bbaa8,Today I am feeling other after everything that happened.,other
+100801,User_ffed702e,I never expected to feel calm about this.,calm
+100802,User_499a42ae,Why am I even angry? No idea.,angry
+100803,User_4e6269f2,I never expected to feel excited about this.,excited
+100804,User_6e22aeda,They said something that made me feel other.,other
+100805,User_8ef420e0,Can't believe how calm this moment feels.,calm
+100806,User_d3981b38,They said something that made me feel other.,other
+100807,User_8da11709,Why am I even calm? No idea.,calm
+100808,User_f5f48d8b,This incident made me completely disgust.,disgust
+100809,User_dd908e55,"Honestly, I'm just excited today.",excited
+100810,User_8a2d07ee,"Honestly, I'm just confused today.",confused
+100811,User_a1ef0908,Everything seems so other right now.,other
+100812,User_7fea3920,"It's a strange day, I'm kinda sad.",sad
+100813,User_aede202e,This incident made me completely other.,other
+100814,User_8d8c33c5,Everything seems so calm right now.,calm
+100815,User_da9da100,This situation makes me feel angry.,angry
+100816,User_245bb392,This situation makes me feel disgust.,disgust
+100817,User_61d0de7f,"It's a strange day, I'm kinda confused.",confused
+100818,User_4537168a,They said something that made me feel confused.,confused
+100819,User_48d517b7,"Honestly, I'm just surprised today.",surprised
+100820,User_b0a1ce22,They said something that made me feel confused.,confused
+100821,User_f6c0195c,"Honestly, I'm just joy today.",joy
+100822,User_0490dc41,This incident made me completely surprised.,surprised
+100823,User_bfbc8250,I never expected to feel disgust about this.,disgust
+100824,User_c20d3ac0,Today I am feeling fear after everything that happened.,fear
+100825,User_7cfd50d0,Why am I even sad? No idea.,sad
+100826,User_08d20912,This incident made me completely happy.,happy
+100827,User_16c026a1,This situation makes me feel sad.,sad
+100828,User_c413501b,Why am I even confused? No idea.,confused
+100829,User_87facdcf,Why am I even sad? No idea.,sad
+100830,User_fe422e81,Why am I even confused? No idea.,confused
+100831,User_f4349122,I never expected to feel joy about this.,joy
+100832,User_e04841d9,Why am I even sad? No idea.,sad
+100833,User_0e8bf10b,Can't believe how fear this moment feels.,fear
+100834,User_9b59bd60,"Honestly, I'm just sad today.",sad
+100835,User_a84dfce9,Can't believe how joy this moment feels.,joy
+100836,User_991c8b12,"It's a strange day, I'm kinda love.",love
+100837,User_fe388907,They said something that made me feel happy.,happy
+100838,User_565bde78,Why am I even love? No idea.,love
+100839,User_846b9164,This situation makes me feel disgust.,disgust
+100840,User_0e12151d,This incident made me completely love.,love
+100841,User_6bec96b8,I never expected to feel joy about this.,joy
+100842,User_c4a98d6f,"It's a strange day, I'm kinda confused.",confused
+100843,User_28b70e65,"Honestly, I'm just excited today.",excited
+100844,User_8157f3e6,This incident made me completely love.,love
+100845,User_d49fb7b3,"It's a strange day, I'm kinda disgust.",disgust
+100846,User_6d314c01,I never expected to feel angry about this.,angry
+100847,User_9cd22036,Everything seems so joy right now.,joy
+100848,User_bc9ec951,Everything seems so confused right now.,confused
+100849,User_2325a989,They said something that made me feel calm.,calm
+100850,User_7ddb90b4,Why am I even surprised? No idea.,surprised
+100851,User_616ab23d,Why am I even calm? No idea.,calm
+100852,User_9779fc39,This incident made me completely other.,other
+100853,User_82bc6895,This situation makes me feel excited.,excited
+100854,User_efefef63,Everything seems so joy right now.,joy
+100855,User_bebe50de,Can't believe how calm this moment feels.,calm
+100856,User_0be6d9b0,Can't believe how joy this moment feels.,joy
+100857,User_f0b0f669,Today I am feeling happy after everything that happened.,happy
+100858,User_c864809b,"Honestly, I'm just joy today.",joy
+100859,User_d9753392,Everything seems so confused right now.,confused
+100860,User_15c67232,Everything seems so confused right now.,confused
+100861,User_45d19dc7,I never expected to feel surprised about this.,surprised
+100862,User_0eced1d0,"Honestly, I'm just disgust today.",disgust
+100863,User_b8808f0d,"It's a strange day, I'm kinda angry.",angry
+100864,User_c0673176,I never expected to feel fear about this.,fear
+100865,User_f2253963,"It's a strange day, I'm kinda confused.",confused
+100866,User_b41cfc61,Why am I even calm? No idea.,calm
+100867,User_57356019,This incident made me completely happy.,happy
+100868,User_7839c374,Everything seems so joy right now.,joy
+100869,User_3e69f7c4,Why am I even joy? No idea.,joy
+100870,User_4586822d,"Honestly, I'm just other today.",other
+100871,User_ae0b0f24,This incident made me completely excited.,excited
+100872,User_10cf4473,Everything seems so confused right now.,confused
+100873,User_a1698598,Everything seems so fear right now.,fear
+100874,User_e4ced41c,Can't believe how fear this moment feels.,fear
+100875,User_d20d0905,They said something that made me feel angry.,angry
+100876,User_43447d17,This incident made me completely other.,other
+100877,User_a38e03e2,Today I am feeling excited after everything that happened.,excited
+100878,User_722b0f4d,"Honestly, I'm just happy today.",happy
+100879,User_651f137d,Everything seems so calm right now.,calm
+100880,User_6d790010,They said something that made me feel happy.,happy
+100881,User_dfd2e37c,This incident made me completely excited.,excited
+100882,User_45899b43,Why am I even calm? No idea.,calm
+100883,User_23b3286f,This situation makes me feel happy.,happy
+100884,User_f91488ca,Can't believe how surprised this moment feels.,surprised
+100885,User_c81bbc8d,This incident made me completely excited.,excited
+100886,User_397d15ef,They said something that made me feel happy.,happy
+100887,User_96508575,I never expected to feel sad about this.,sad
+100888,User_c68e34b4,They said something that made me feel love.,love
+100889,User_5559f0f9,They said something that made me feel happy.,happy
+100890,User_3c240d3d,Can't believe how confused this moment feels.,confused
+100891,User_4c3f51bd,This situation makes me feel other.,other
+100892,User_8db85425,This situation makes me feel fear.,fear
+100893,User_3bb57367,Everything seems so joy right now.,joy
+100894,User_9cc14fee,This situation makes me feel calm.,calm
+100895,User_fbf1ba54,"Honestly, I'm just surprised today.",surprised
+100896,User_54b4947d,They said something that made me feel surprised.,surprised
+100897,User_6ebaafc9,This incident made me completely angry.,angry
+100898,User_ccf528b2,"Honestly, I'm just happy today.",happy
+100899,User_14c67b1c,Everything seems so calm right now.,calm
+100900,User_a2ade1cb,Can't believe how angry this moment feels.,angry
+100901,User_bc3c77d0,This situation makes me feel other.,other
+100902,User_abfcecce,Why am I even angry? No idea.,angry
+100903,User_058cee9b,"Honestly, I'm just confused today.",confused
+100904,User_4290b732,This incident made me completely fear.,fear
+100905,User_d2a90227,They said something that made me feel love.,love
+100906,User_f83aada7,"Honestly, I'm just disgust today.",disgust
+100907,User_95d59203,Why am I even sad? No idea.,sad
+100908,User_9d7b094e,This incident made me completely excited.,excited
+100909,User_44033d47,I never expected to feel joy about this.,joy
+100910,User_a4168d6f,This situation makes me feel happy.,happy
+100911,User_792dd0a6,Today I am feeling confused after everything that happened.,confused
+100912,User_089bdad2,They said something that made me feel angry.,angry
+100913,User_777d4737,Why am I even angry? No idea.,angry
+100914,User_b4149afb,Can't believe how happy this moment feels.,happy
+100915,User_e14e83d3,This incident made me completely love.,love
+100916,User_b48ce4a4,This incident made me completely other.,other
+100917,User_532ed0a3,Can't believe how disgust this moment feels.,disgust
+100918,User_798f3fc0,"It's a strange day, I'm kinda confused.",confused
+100919,User_93db9b40,"It's a strange day, I'm kinda disgust.",disgust
+100920,User_d311de45,They said something that made me feel calm.,calm
+100921,User_718fe9f3,"It's a strange day, I'm kinda angry.",angry
+100922,User_120d5fc0,This incident made me completely calm.,calm
+100923,User_ec151d9c,Why am I even other? No idea.,other
+100924,User_3eaf0d3d,This situation makes me feel fear.,fear
+100925,User_e488d31a,"Honestly, I'm just other today.",other
+100926,User_1b3e0723,I never expected to feel happy about this.,happy
+100927,User_b3d2e886,Why am I even happy? No idea.,happy
+100928,User_338b9d5d,They said something that made me feel joy.,joy
+100929,User_e74f1a32,"Honestly, I'm just confused today.",confused
+100930,User_636e1b84,Today I am feeling calm after everything that happened.,calm
+100931,User_e10b6cd7,This incident made me completely excited.,excited
+100932,User_ecb7d6cc,"It's a strange day, I'm kinda angry.",angry
+100933,User_4930ed55,Can't believe how disgust this moment feels.,disgust
+100934,User_e30ea849,Everything seems so fear right now.,fear
+100935,User_3b79be59,Everything seems so joy right now.,joy
+100936,User_6d20b994,"Honestly, I'm just fear today.",fear
+100937,User_6e2fdb2d,Everything seems so calm right now.,calm
+100938,User_7ec9d3de,Why am I even joy? No idea.,joy
+100939,User_3bec84d7,Why am I even other? No idea.,other
+100940,User_785a52b5,"Honestly, I'm just surprised today.",surprised
+100941,User_eb9d72fb,Why am I even excited? No idea.,excited
+100942,User_7f715537,Today I am feeling surprised after everything that happened.,surprised
+100943,User_10485488,Everything seems so excited right now.,excited
+100944,User_d4267670,Everything seems so confused right now.,confused
+100945,User_3265ab71,They said something that made me feel angry.,angry
+100946,User_8f7f69b7,They said something that made me feel disgust.,disgust
+100947,User_9cf855be,This situation makes me feel confused.,confused
+100948,User_418b3b25,"It's a strange day, I'm kinda sad.",sad
+100949,User_b3c036eb,Today I am feeling other after everything that happened.,other
+100950,User_68dabe3f,This situation makes me feel love.,love
+100951,User_856db618,They said something that made me feel fear.,fear
+100952,User_5802c95d,This situation makes me feel disgust.,disgust
+100953,User_56880395,Can't believe how calm this moment feels.,calm
+100954,User_f9bf9148,They said something that made me feel confused.,confused
+100955,User_0e85dc58,"It's a strange day, I'm kinda fear.",fear
+100956,User_bbf5a8ef,"It's a strange day, I'm kinda joy.",joy
+100957,User_4093d61f,Why am I even excited? No idea.,excited
+100958,User_03c5a350,They said something that made me feel joy.,joy
+100959,User_8f6d6e9e,They said something that made me feel surprised.,surprised
+100960,User_1ca75a26,Why am I even love? No idea.,love
+100961,User_b457eaec,They said something that made me feel sad.,sad
+100962,User_4a2faf32,"Honestly, I'm just fear today.",fear
+100963,User_01e7cda9,Why am I even other? No idea.,other
+100964,User_01f9d04e,Today I am feeling love after everything that happened.,love
+100965,User_a9dba16f,This situation makes me feel surprised.,surprised
+100966,User_e3c9857b,Can't believe how love this moment feels.,love
+100967,User_a7a6a698,They said something that made me feel other.,other
+100968,User_04c7fbba,They said something that made me feel other.,other
+100969,User_7a0b2c55,Can't believe how love this moment feels.,love
+100970,User_d061c139,"It's a strange day, I'm kinda sad.",sad
+100971,User_b9bf70de,"It's a strange day, I'm kinda fear.",fear
+100972,User_56726cd3,This situation makes me feel excited.,excited
+100973,User_94f2f39c,This incident made me completely joy.,joy
+100974,User_52e527b3,Today I am feeling love after everything that happened.,love
+100975,User_3abe11b8,Why am I even disgust? No idea.,disgust
+100976,User_fa3cc967,They said something that made me feel love.,love
+100977,User_d08931ee,This incident made me completely calm.,calm
+100978,User_1c2f5909,Today I am feeling sad after everything that happened.,sad
+100979,User_03f78619,I never expected to feel fear about this.,fear
+100980,User_9dc15f93,Today I am feeling fear after everything that happened.,fear
+100981,User_c76a40bc,This incident made me completely calm.,calm
+100982,User_f61ac6a6,"Honestly, I'm just confused today.",confused
+100983,User_e642038d,Why am I even excited? No idea.,excited
+100984,User_a6cd924f,"Honestly, I'm just calm today.",calm
+100985,User_95dd8bfd,This situation makes me feel disgust.,disgust
+100986,User_e4ee237e,Everything seems so confused right now.,confused
+100987,User_096fa5dc,This situation makes me feel joy.,joy
+100988,User_1ed8c31c,I never expected to feel happy about this.,happy
+100989,User_2093a5d4,Today I am feeling joy after everything that happened.,joy
+100990,User_1db1c1d7,This situation makes me feel love.,love
+100991,User_28662509,They said something that made me feel angry.,angry
+100992,User_0ff83bec,Everything seems so other right now.,other
+100993,User_39937c1f,This incident made me completely sad.,sad
+100994,User_b7f216b3,They said something that made me feel other.,other
+100995,User_c584ba23,This situation makes me feel disgust.,disgust
+100996,User_bbdc5526,Can't believe how fear this moment feels.,fear
+100997,User_ea8065cf,They said something that made me feel fear.,fear
+100998,User_d71aa143,Why am I even surprised? No idea.,surprised
+100999,User_4ed0f72f,Today I am feeling calm after everything that happened.,calm
